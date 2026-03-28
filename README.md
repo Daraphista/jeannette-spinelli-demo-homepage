@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/ee15903d-e01c-4363-9c25-03baa
 3. Run the app:
    `npm run dev`
 # jeannette-spinelli-demo-homepage
+# jeannette-spinelli-demo-homepage
